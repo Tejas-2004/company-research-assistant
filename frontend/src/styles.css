@@ -1,0 +1,37 @@
+:root {
+  --bg: #ffffff;
+  --muted: #666;
+  --accent: #2b8aed;
+  --card: #f8fafc;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: var(--bg); color: #111; }
+
+.app { display: flex; height: 100vh; }
+.left { width: 44%; border-right: 1px solid #e6e9ef; padding: 18px; display:flex; flex-direction: column; gap: 12px; }
+.right { width: 56%; padding: 18px; overflow-y: auto; }
+
+.header { display:flex; align-items:center; justify-content:space-between; }
+.h1 { font-size: 18px; font-weight: 600; }
+
+.chatBox { border: 1px solid #e6e9ef; padding: 12px; border-radius: 8px; height: calc(100% - 120px); overflow-y: auto; background: #fff; }
+.inputRow { display:flex; gap:8px; margin-top: 8px; }
+.input { flex:1; padding:10px 12px; border:1px solid #dbe3ef; border-radius:8px; }
+.button { padding: 10px 14px; background: var(--accent); color: white; border: none; border-radius:8px; cursor: pointer; }
+
+.msg { margin-bottom:10px; padding:8px 10px; border-radius:8px; max-width: 85%; }
+.msg.user { background: #e8f4ff; align-self:flex-end; }
+.msg.agent { background: #f5f7fb; }
+
+.badge { font-size:12px; padding:4px 8px; background:#eef6ff; border-radius: 999px; color: var(--accent); }
+
+.card { background: var(--card); border: 1px solid #e6e9ef; padding: 14px; border-radius: 8px; margin-bottom: 12px; }
+.card h3 { margin:0 0 8px 0; font-size: 16px; }
+.card p { margin:0; white-space: pre-wrap; color:#111; }
+
+.editArea { margin-top:8px; display:flex; flex-direction:column; gap:8px; }
+textarea { width:100%; min-height:120px; padding:10px; border-radius:8px; border:1px solid #dbe3ef; resize:vertical; }
+.small { font-size:13px; color: var(--muted); }
+
+.footerNote { font-size:12px; color:var(--muted); margin-top:8px; }
